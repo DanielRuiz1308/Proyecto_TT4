@@ -27,3 +27,10 @@ La aplicación utiliza el conjunto de datos `vehicles_us.csv` y permite realizar
 ```bash
 streamlit run app.py
 ```
+
+## Aplicación web desplegada
+
+La aplicación web está disponible en Render a través del siguiente enlace:
+
+[https://proyecto-tt4.onrender.com](https://proyecto-tt4.onrender.com)
+
